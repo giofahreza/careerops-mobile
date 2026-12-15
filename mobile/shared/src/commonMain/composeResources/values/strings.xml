@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Career Ops</string>
+    <string name="connection_eyebrow">CAREER OPS · PRIVATE WORKSPACE</string>
+    <string name="connection_title">Your career workspace, on the go.</string>
+    <string name="connection_description">Connect to the Career Ops web app you already use. Your pipeline, reports, documents, and settings stay on that server.</string>
+    <string name="server_section_title">Workspace address</string>
+    <string name="server_address_label">HTTPS server address</string>
+    <string name="server_address_placeholder">https://careerops.example.com</string>
+    <string name="server_address_invalid">Enter a valid HTTPS server address with no path or credentials.</string>
+    <string name="security_title">Protect access to your server</string>
+    <string name="security_description">The Career Ops API does not authenticate devices. HTTPS encrypts traffic but does not restrict who can use the API. Connect only through a private VPN or an authenticated gateway that protects every request.</string>
+    <string name="security_confirmation">I confirmed this server is reachable only by me or trusted members of my private network.</string>
+    <string name="connect_button">Connect to workspace</string>
+    <string name="connection_disclaimer">This confirmation is a reminder, not an access control. Do not expose the server directly to the public internet.</string>
+    <string name="workspace_title">Career Ops</string>
+    <string name="refresh_button">Refresh</string>
+    <string name="disconnect_button">Disconnect</string>
+    <string name="loading_workspace">Connecting to your workspace…</string>
+    <string name="workspace_unavailable_title">Workspace unavailable</string>
+    <string name="workspace_unavailable_description">Check your VPN or gateway connection and try again. The server address and response details are not shown here.</string>
+    <string name="retry_button">Try again</string>
+    <string name="connected_to">Connected to %1$s</string>
+</resources>
