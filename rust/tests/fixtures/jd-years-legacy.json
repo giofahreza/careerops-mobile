@@ -1,0 +1,1346 @@
+{
+  "source": "career-ops-1.41.0/tests/jd-years.test.mjs, jd-years-digit-sentence.test.mjs, jd-years-zh.test.mjs (read-only parity fixtures)",
+  "parse_cases": [
+    {
+      "text": "5+ years of experience in product management",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Minimum of five (5) years of relevant experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "A minimum of 6 years’ experience in management consulting",
+      "status": "stated",
+      "min": 6,
+      "max": null,
+      "confident": true,
+      "display": "6+"
+    },
+    {
+      "text": "5 or more years of experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "At least two years in investment banking or consulting",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "3+ yrs exp in data analytics",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "10-plus years of software engineering experience",
+      "status": "stated",
+      "min": 10,
+      "max": null,
+      "confident": true,
+      "display": "10+"
+    },
+    {
+      "text": "Years of experience: 3-5 years",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "Years of experience: 5.",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Years of experience: five",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Required. Years of experience: 3-5.",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "Years of experience: 5 or more",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Preferred: approx. 3 years of experience",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 3+"
+    },
+    {
+      "text": "Minimum of five (5) years of experience preferred",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 5+"
+    },
+    {
+      "text": "Five years of experience, two years preferred",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Seven plus years of experience leading teams",
+      "status": "stated",
+      "min": 7,
+      "max": null,
+      "confident": true,
+      "display": "7+"
+    },
+    {
+      "text": "Requires five years of experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Five years experience required",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Minimum twenty-two years of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Minimum twenty five years of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Minimum sixty-five years of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Minimum sixty years of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Minimum twenty–five years of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Minimum twenty-one year of experience required",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "twenty-five and 3 years of experience required",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "At least one year of experience required",
+      "status": "stated",
+      "min": 1,
+      "max": null,
+      "confident": true,
+      "display": "1+"
+    },
+    {
+      "text": "Three years of experience required; thirty-five years preferred",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "Five years of experience required, plus the following:",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "5 years of experience required, plus the following:",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Qualifications\nTen years of relevant experience\nBS degree",
+      "status": "stated",
+      "min": 10,
+      "max": null,
+      "confident": true,
+      "display": "10+"
+    },
+    {
+      "text": "Experience: 3+ years.",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "3 years of experience required.",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "At least 1 year of experience in a fast-paced environment",
+      "status": "stated",
+      "min": 1,
+      "max": null,
+      "confident": true,
+      "display": "1+"
+    },
+    {
+      "text": "18 months of experience in a customer-facing role",
+      "status": "stated",
+      "min": 1.5,
+      "max": null,
+      "confident": true,
+      "display": "1.5+"
+    },
+    {
+      "text": "5+ years of Python experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "3-5 years experience in finance",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "Typically requires 2–4 years of related experience",
+      "status": "stated",
+      "min": 2,
+      "max": 4,
+      "confident": true,
+      "display": "2-4"
+    },
+    {
+      "text": "Between 3 and 6 years of experience in consulting",
+      "status": "stated",
+      "min": 3,
+      "max": 6,
+      "confident": true,
+      "display": "3-6"
+    },
+    {
+      "text": "4 to 8 years of experience in corporate development",
+      "status": "stated",
+      "min": 4,
+      "max": 8,
+      "confident": true,
+      "display": "4-8"
+    },
+    {
+      "text": "3-to-5 years of experience in sales",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "3~5 years of experience in sales",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "3 to-5 years of experience in sales",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "<ul><li>4-8 years of experience in corporate development</li><li>MBA preferred</li></ul>",
+      "status": "stated",
+      "min": 4,
+      "max": 8,
+      "confident": true,
+      "display": "4-8"
+    },
+    {
+      "text": "0-2 years of professional experience",
+      "status": "stated",
+      "min": 0,
+      "max": 2,
+      "confident": true,
+      "display": "0-2"
+    },
+    {
+      "text": "Bachelor degree with 7 years of experience, or a Master degree with 5 years of experience.",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5/7+ by degree"
+    },
+    {
+      "text": "10 or more years with a Bachelor’s Degree, or at least 8 years with an Advanced Degree, or 2 years with a PhD",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2/8/10+ by degree"
+    },
+    {
+      "text": "BS in Computer Science + 7 years of experience / MS + 5 years",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5/7+ by degree"
+    },
+    {
+      "text": "Bachelor’s degree or 4 years of equivalent experience.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Bachelor's degree and 5+ years of experience, or equivalent",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "2 years of experience required, 5 years preferred",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "5 years preferred, 2 years of experience required",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "Minimum 2 years of experience, 5 years preferred",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "10+ years of experience (15+ preferred)",
+      "status": "stated",
+      "min": 10,
+      "max": null,
+      "confident": true,
+      "display": "10+"
+    },
+    {
+      "text": "5 years of experience, ideally 8",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "5 years (8 preferred) of experience in sales",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Ideally 4+ years in a strategy role",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 4+"
+    },
+    {
+      "text": "Preferred qualifications:\n- 8 years of experience in strategy",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 8+"
+    },
+    {
+      "text": "Minimum qualifications:\n- 5 years of experience in finance\nPreferred qualifications:\n- 8 years of experience in strategy",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "<p>Preferred qualifications</p><ul><li>\n<p>8 years of experience in strategy</p>\n</li></ul>",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 8+"
+    },
+    {
+      "text": "<p>Minimum qualifications</p><ul><li>\n<p>5 years of experience in finance</p>\n</li></ul><p>Preferred qualifications</p><ul><li>\n<p>8 years of experience in strategy</p>\n</li></ul>",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "<p>Preferred qualifications</p><ul><li></li><li>8 years of experience in strategy</li></ul>",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 8+"
+    },
+    {
+      "text": "<p>Minimum qualifications</p><ul><li></li><li>5 years of experience in finance</li></ul>",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Preferred qualifications:\n*\n8 years of experience in strategy",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 8+"
+    },
+    {
+      "text": "1.5 years of experience in finance",
+      "status": "stated",
+      "min": 1.5,
+      "max": null,
+      "confident": true,
+      "display": "1.5+"
+    },
+    {
+      "text": "Required: 3+ years in FP&A. Preferred: 5+ years in strategy.",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "5+ years of experience is a plus",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 5+"
+    },
+    {
+      "text": "Nice to have\n- 3 years of experience in fintech",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 3+"
+    },
+    {
+      "text": "Minimum of 2 years of frontend engineering experience preferred",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 2+"
+    },
+    {
+      "text": "- Minimum 5 years of experience building software\n- Minimum 3 years of experience building in AWS (with Terraform)",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3/5+"
+    },
+    {
+      "text": "2+ years of experience with SQL",
+      "status": "skill-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "skill 2+"
+    },
+    {
+      "text": "3+ years of hands-on experience with Kubernetes",
+      "status": "skill-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "skill 3+"
+    },
+    {
+      "text": "7+ years of experience, including 2 years managing people",
+      "status": "stated",
+      "min": 7,
+      "max": null,
+      "confident": true,
+      "display": "7+"
+    },
+    {
+      "text": "3+ years of experience in strategy; 6+ years in finance",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3/6+"
+    },
+    {
+      "text": "- 5+ years of professional software development experience\n- 2+ years of experience as a mentor or tech lead",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2/5+"
+    },
+    {
+      "text": "- 8+ years practicing employment law",
+      "status": "stated",
+      "min": 8,
+      "max": null,
+      "confident": true,
+      "display": "8+"
+    },
+    {
+      "text": "What We Require:\n- 3+ years of experience in finance within a US multi-national company",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "- Extensive security experience (3+ years) in at least one major platform",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "- 2+ years technical engineering experience",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "- 4+ years of experience with Linux system administration",
+      "status": "skill-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "skill 4+"
+    },
+    {
+      "text": "No prior experience required",
+      "status": "stated",
+      "min": 0,
+      "max": null,
+      "confident": true,
+      "display": "0+"
+    },
+    {
+      "text": "We have over 20 years of experience serving clients.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Our team brings 15 years of combined experience to every engagement.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Four-year degree required.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "A 4-year degree in economics",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Must be 18 years of age or older",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Our company was founded 12 years ago",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Equity vests over 4 years",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Within 2 years you will lead the team.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Over the past 10 years, Acme has grown to 5,000 employees.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "This is a 12-month contract",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Revenue grew 40% year-over-year for 3 years",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "This is a year-long rotational program for new graduates",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Pay is about $100K a year, depending on experience.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Join our 3-year rotational program; prior experience welcome",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "You'll work alongside engineers with 10+ years of experience",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Learn from mentors who have 15 years in the industry.",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "Even better if you have:\n- 8+ years of experience in strategy",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 8+"
+    },
+    {
+      "text": "Bonus points:\n- 6 years in fintech",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 6+"
+    },
+    {
+      "text": "5+ years of experience, or an equivalent combination of education and experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": false,
+      "display": "5+ or equivalent"
+    },
+    {
+      "text": "- 5+ years of relevant experience\n- Or an equivalent combination of education and experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": false,
+      "display": "5+ or equivalent"
+    },
+    {
+      "text": "A year of experience in customer support",
+      "status": "stated",
+      "min": 1,
+      "max": null,
+      "confident": true,
+      "display": "1+"
+    },
+    {
+      "text": "We are 10 years old. 3+ years of experience required.",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "Founded 12 years ago. 5 years of experience in sales.",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "5+ years of experience (8+ preferred)",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "At least 4 years of experience, 6+ years a plus",
+      "status": "stated",
+      "min": 4,
+      "max": null,
+      "confident": true,
+      "display": "4+"
+    },
+    {
+      "text": "At least 3 (three) years of experience",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "3 (three)+ years of experience",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "5 and above years of experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "5 or above years of experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Years of experience: 5+",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Total years of experience: 8",
+      "status": "stated",
+      "min": 8,
+      "max": null,
+      "confident": true,
+      "display": "8+"
+    },
+    {
+      "text": "Years of experience required: 3-5",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "Experience (in years): 4+",
+      "status": "stated",
+      "min": 4,
+      "max": null,
+      "confident": true,
+      "display": "4+"
+    }
+  ],
+  "digit_sentence_cases": [
+    {
+      "text": "We were founded 15 years ago. 3 years of experience required",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "Our team has been together for 20 years. 5+ years of experience required.",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Requires a B.S. 3 years of experience required",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "Years of experience: eighteen years",
+      "status": "stated",
+      "min": 18,
+      "max": null,
+      "confident": true,
+      "display": "18+"
+    },
+    {
+      "text": "Requirements:\n- 5 years of experience, preferably for a 3-person team",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 5+"
+    },
+    {
+      "text": "5 years of experience required, 8+ preferred",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Years of experience: 5 preferred, experience (years): 3 required.",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "5 years of experience, 3-year experience preferred",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    }
+  ],
+  "never_out": [
+    "Up to 10 years of experience in finance.",
+    "Less than 8 years of professional experience",
+    "No more than 6 years of experience",
+    "5 years of experience maximum.",
+    "Requirements:\n- 6 years of experience or less",
+    "You'll join a team that averages 12 years of industry experience.",
+    "Manage a team of analysts with 5-8 years of experience.",
+    "Responsibilities:\n- Support clients with 10+ years of experience in the market.",
+    "Experience hiring candidates with 10+ years of experience.",
+    "Requirements:\n- 2+ years of experience with SQL\nWhat we'd love to see\n- 8+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nAdditional Qualifications\n- 8+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nPreferred Qualifications (any 2 of the following)\n- 7+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nIt would be great if you also have the following things\n- 7+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nPreferred qualifications\n- Excellent communication skills\n- 8+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nNice to have\n- Experience in fintech\n- 8+ years of experience in payments",
+    "Requirements:\n- 2+ years of experience with SQL\nBonus points\n- Startup experience\n- 7+ years of experience with data platforms",
+    "<p>Requirements:</p><ul><li>2+ years of experience with SQL</li></ul><p>Preferred qualifications</p><ul><li>Strong analytical skills</li><li>8+ years of experience in fintech</li></ul>",
+    "Requirements:\n2+ years of experience with SQL\nPreferred qualifications\nExperience in fintech\n8+ years of experience in payments",
+    "<p>Requirements:</p><ul><li>2+ years of experience with SQL</li></ul><p>Preferred qualifications</p><ul><li>\n<p>Strong analytical skills</p></li><li><p>8+ years of experience in fintech</p></li></ul>",
+    "Requirements:\n- 2+ years of experience with SQL\nPreferred qualifications\n-\nStrong analytical skills\n- 8+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nPreferred qualifications\n-\n\nExcellent communication skills\n- 8+ years of experience in fintech",
+    "Requirements:\n- 2+ years of experience with SQL\nPreferred qualifications\nExperience in fintech:\n- 8+ years of experience in payments",
+    "Requirements:\n- 2+ years of experience with SQL\nNice to have\n- Experience with:\n- 8+ years of Kafka"
+  ],
+  "chinese_cases": [
+    {
+      "text": "任职要求：5年以上后端开发经验。",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Requirements: 5+ years of backend development experience.",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "任职要求：3-5年工作经验",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "Requirements: 3-5 years of work experience",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "五年以上工作经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "Five or more years of work experience",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "至少3年相关工作经验",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "At least 3 years of relevant work experience",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "3年+ 开发经验",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "3+年开发经验",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "5年及以上互联网产品经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "3年（含）以上相关经验",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "不少于5年开发经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "十年以上经验",
+      "status": "stated",
+      "min": 10,
+      "max": null,
+      "confident": true,
+      "display": "10+"
+    },
+    {
+      "text": "任职要求：五年以上经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "团队希望候选人拥有10年经验",
+      "status": "stated",
+      "min": 10,
+      "max": null,
+      "confident": true,
+      "display": "10+"
+    },
+    {
+      "text": "合同管理5年以上工作经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "十五年以上从业经验",
+      "status": "stated",
+      "min": 15,
+      "max": null,
+      "confident": true,
+      "display": "15+"
+    },
+    {
+      "text": "两年以上工作经验",
+      "status": "stated",
+      "min": 2,
+      "max": null,
+      "confident": true,
+      "display": "2+"
+    },
+    {
+      "text": "2.5年以上工作经验",
+      "status": "stated",
+      "min": 2.5,
+      "max": null,
+      "confident": true,
+      "display": "2.5+"
+    },
+    {
+      "text": "5年后端开发经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "工作年限：3年以上",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "5年以上後端開發經驗",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "工作经验：三到五年",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "3～5年相关经验",
+      "status": "stated",
+      "min": 3,
+      "max": 5,
+      "confident": true,
+      "display": "3-5"
+    },
+    {
+      "text": "1至3年工作经验",
+      "status": "stated",
+      "min": 1,
+      "max": 3,
+      "confident": true,
+      "display": "1-3"
+    },
+    {
+      "text": "3年以上Java、Go开发经验，熟悉MySQL",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "3年以上经验，有大厂背景者优先",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "有3年以上工作经验者优先",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 3+"
+    },
+    {
+      "text": "有3年以上工作经验的，优先考虑",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 3+"
+    },
+    {
+      "text": "加分项：5年以上大厂经验",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 5+"
+    },
+    {
+      "text": "本科学历或5年以上工作经验",
+      "status": "none",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "none stated"
+    },
+    {
+      "text": "本科及以上学历，5年以上工作经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "本科5年以上工作经验，硕士3年以上",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3/5+ by degree"
+    },
+    {
+      "text": "5年以上工作经验，其中2年以上团队管理经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    },
+    {
+      "text": "任职要求：\n- 熟悉 Go 语言\n- 3年以上后端开发经验\n加分项：\n- 5年以上大厂经验",
+      "status": "stated",
+      "min": 3,
+      "max": null,
+      "confident": true,
+      "display": "3+"
+    },
+    {
+      "text": "加分项：\n- 5年以上大厂经验",
+      "status": "preferred-only",
+      "min": null,
+      "max": null,
+      "confident": false,
+      "display": "pref 5+"
+    },
+    {
+      "text": "岗位职责：\n- 负责后端服务\n- 5年以上经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": false,
+      "display": "5+"
+    },
+    {
+      "text": "岗位职责：\n- 要求5年以上经验",
+      "status": "stated",
+      "min": 5,
+      "max": null,
+      "confident": true,
+      "display": "5+"
+    }
+  ],
+  "chinese_not_a_bar": [
+    "公司成立5年，团队经验丰富。",
+    "公司成立10年以上，拥有丰富的行业经验",
+    "我们团队拥有10年行业经验",
+    "团队成员平均8年经验",
+    "团队拥有10年以上行业经验",
+    "5年内有相关经验",
+    "近3年有互联网行业经验",
+    "过去五年的项目经验",
+    "5年以下工作经验",
+    "不超过5年工作经验",
+    "工作经验5年以内",
+    "2021年3月起有开发经验",
+    "大学3年级以上，有实习经验",
+    "合同期3年，经验丰富者优先",
+    "合同期5年以上，要求有相关工作经验。",
+    "服务期不少于3年，有相关经验者优先",
+    "合同期限为3年以上，需有相关经验",
+    "3年制大专及以上学历，有相关经验",
+    "年薪30万，五险一金，经验不限",
+    "35岁以下，有销售经验",
+    "5年以上",
+    "3-5年"
+  ]
+}
