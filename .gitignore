@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+**/target/
+**/node_modules/
+local.properties
+.idea/
+.kotlin/
+iosApp/DerivedData/
+.agent-work/
+.axiomcode/
+*.xcuserstate
+xcuserdata/
